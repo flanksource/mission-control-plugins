@@ -427,7 +427,6 @@ Rule of thumb: if an operator might want to grep for it tomorrow, use
 | [`postgres/`](postgres/) | Postgres introspection — sessions, locks, schema, console |
 | [`sql-server/`](sql-server/) | SQL Server introspection |
 | [`s3/`](s3/) | S3 bucket browsing from connection items |
-| [`arthas/`](arthas/) | JVM diagnostics via Arthas |
 
 [go-plugin]: https://github.com/hashicorp/go-plugin
 [clicky]: https://github.com/flanksource/clicky

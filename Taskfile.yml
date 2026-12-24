@@ -285,8 +285,6 @@ tasks:
     desc: Run go mod tidy on all plugins
     cmds:
       - task: plugin:tidy
-        vars: { PLUGIN: arthas }
-      - task: plugin:tidy
         vars: { PLUGIN: golang }
       - task: plugin:tidy
         vars: { PLUGIN: inspektor-gadget }
@@ -307,8 +305,6 @@ tasks:
     desc: Run golangci-lint on all plugins
     deps: [golangci-lint]
     cmds:
-      - task: plugin:lint
-        vars: { PLUGIN: arthas }
       - task: plugin:lint
         vars: { PLUGIN: golang }
       - task: plugin:lint
@@ -467,13 +463,6 @@ tasks:
           TARGET_GOARCH: '{{.TARGET_GOARCH | default ""}}'
           DEBUG: '{{.DEBUG | default "false"}}'
 
-  lint:plugin:arthas:
-    desc: Lint the arthas plugin
-    deps: [golangci-lint]
-    cmds:
-      - task: plugin:lint
-        vars: { PLUGIN: arthas }
-
   lint:plugin:golang:
     desc: Lint the golang plugin
     deps: [golangci-lint]
@@ -522,12 +511,6 @@ tasks:
     cmds:
       - task: plugin:lint
         vars: { PLUGIN: sql-server }
-
-  build:plugin:arthas:
-    desc: Build and install the arthas plugin
-    cmds:
-      - task: plugin:build
-        vars: { PLUGIN: arthas, DEBUG: '{{.DEBUG | default "false"}}' }
 
   build:plugin:golang:
     desc: Build and install the golang plugin
