@@ -7,3 +7,16 @@ overrides:
   dompurify: 3.4.12
   '@babel/core': 7.29.6
   esbuild: 0.28.1
+
+# These packages import react from their type declarations without declaring
+# @types/react, so the global virtual store does not link it and their prop
+# types silently become `any`.
+packageExtensions:
+  "@flanksource/clicky-ui": &react-types
+    peerDependencies:
+      "@types/react": "*"
+    peerDependenciesMeta:
+      "@types/react":
+        optional: true
+  "@tanstack/react-query": *react-types
+  "lucide-react": *react-types
