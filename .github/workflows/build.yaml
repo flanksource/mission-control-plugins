@@ -77,7 +77,11 @@ jobs:
 
       - name: Setup Task
         if: steps.changes.outputs.changed == 'true'
-        uses: arduino/setup-task@v2
+        uses: flanksource/deps@v1.0.70
+        with:
+          version: v1.0.70
+          tools: task@3.47.0
+          GITHUB_TOKEN: ${{ github.token }}
 
       - name: Build plugin
         if: steps.changes.outputs.changed == 'true'
