@@ -6,7 +6,7 @@ settings:
 
 overrides:
   shell-quote: 1.8.4
-  dompurify: 3.4.12
+  dompurify: 3.4.17
   '@babel/core': 7.29.6
   esbuild: 0.28.1
 
@@ -997,8 +997,8 @@ packages:
   devlop@1.1.0:
     resolution: {integrity: sha512-RWmIqhcFf1lRYBvNmr7qTNuyCt/7/ns2jbpp1+PalgE/rDQcBT0fioSMUpJ93irlUhC5hrg4cYqe6U+0ImW0rA==}
 
-  dompurify@3.4.12:
-    resolution: {integrity: sha512-zQvGet8Z2sWbQhCmfFz/T5QWH2oBmjnqK3qvOjaqaNLrLEF912WamU+ohnTp0TCep/MFVHpdJuCZEdFOdTnEFg==}
+  dompurify@3.4.17:
+    resolution: {integrity: sha512-B/pSlYVHQ58kqISD/yDjuJ1yfzI34m1gF4lAod2bwSRhiN4K5Cl3H8Af7hqB2PmTL911tdEudnnXn5FnhRoz0w==}
 
   electron-to-chromium@1.5.348:
     resolution: {integrity: sha512-QC2X59nRlycQQMc4ZXjSVBX+tSgJfgRtcrYHbIZLgOV2dCvefoQGegLR7lLXKgpPpSuVmJU19LMzGrSa2C7k3Q==}
@@ -1793,7 +1793,7 @@ snapshots:
       '@tanstack/react-query': 5.101.4(react@18.3.1)
       class-variance-authority: 0.7.1
       clsx: 2.1.1
-      dompurify: 3.4.12
+      dompurify: 3.4.17
       jotai: 2.20.2(@babel/core@7.29.6)(@babel/template@7.28.6)(@types/react@18.3.29)(react@18.3.1)
       monaco-editor: 0.55.1
       monaco-yaml: 5.1.1(monaco-editor@0.55.1)
@@ -2320,7 +2320,7 @@ snapshots:
     dependencies:
       dequal: 2.0.3
 
-  dompurify@3.4.12:
+  dompurify@3.4.17:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
 
@@ -2522,7 +2522,7 @@ snapshots:
 
   monaco-editor@0.55.1:
     dependencies:
-      dompurify: 3.4.12
+      dompurify: 3.4.17
       marked: 14.0.0
 
   monaco-languageserver-types@0.3.4:
